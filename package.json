@@ -1,0 +1,15 @@
+{
+  "name": "@ezoic/gdevelop-sdk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "package": "node scripts/build.mjs && python3 scripts/package.py"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
